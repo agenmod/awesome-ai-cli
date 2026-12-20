@@ -134,6 +134,7 @@ LLMs, voice synthesis, image generation — CLI entry points for AI services.
 | **[OpenAI CLI](https://platform.openai.com)** | GPT/DALL-E/Whisper access | `pip install openai` | ⭐⭐⭐ | ❌ | ❌ |
 | **[Replicate CLI](https://github.com/replicate/replicate-python)** | Run open-source models in one command | `pip install replicate` | ⭐⭐⭐ | ❌ | ❌ |
 | **[Axe](https://github.com/jrswab/axe)** | Lightweight AI Agent runner, TOML-defined, Unix-style composable | `go install github.com/jrswab/axe@latest` | ⭐⭐⭐⭐ | ❌ | ✅ |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - | - |
 
 **[`^ back to top ^`](#table-of-contents)**
 
