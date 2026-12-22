@@ -349,7 +349,7 @@
       "tags": ["official", "git", "essential"]
     },
     {
-      "name": "Vercel CLI",
+      "name": "Claude Limit Saver",       "id": "claude-limit-saver",       "category": "dev",       "description": "Local zero-dependency Rust CLI (clsaver) that compresses prompts and context, estimates tokens, dedupes logs, compacts JSON, summarizes long chats, and tracks usage budgets so Claude limits last longer; deterministic, no network or API key",       "install": "cargo install claude-limit-saver",       "repo": "https://github.com/aaqilmohamedkt/claude-limit-saver",       "website": "https://github.com/aaqilmohamedkt/claude-limit-saver",       "hasSkills": true,       "hasMCP": false,       "hasJSON": false,       "hasNonInteractive": true,       "hasDryRun": false,       "score": {         "aiDesign": 3,         "structuredOutput": 1,         "selfDiscovery": 3,         "preview": 3,         "contextSize": 5       },       "tags": ["ai", "claude", "context", "open-source", "rust"]     },     {       "name": "Vercel CLI",
       "id": "vercel-cli",
       "category": "cloud",
       "description": "Vercel 官方 CLI，一键部署前端项目、管理域名、查看日志，AI 可自动完成部署流程",
